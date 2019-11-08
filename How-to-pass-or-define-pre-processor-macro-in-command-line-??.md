@@ -1,6 +1,3 @@
-
-**# How to pass or define pre-processor macro in command line ??**
-
 -D compiler option can allow to pass or define pre-processor macro in command line
 
 EX - sample.c
