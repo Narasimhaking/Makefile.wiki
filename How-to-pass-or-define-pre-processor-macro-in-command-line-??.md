@@ -19,7 +19,7 @@ EX - sample.c
 	 #endif
 `}`
  
-Then pass below command while compiling the sample.c file
+Then pass below command while compiling the sample.c
 
 `gcc -DTEST -o sample sample.c`
 
